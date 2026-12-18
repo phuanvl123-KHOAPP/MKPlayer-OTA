@@ -2,7 +2,7 @@
   "versionCode": 209,
   "versionName": "2.6.4-selfota-1",
   "apkUrl": "https://raw.githubusercontent.com/phuanvl123-KHOAPP/MKPlayer-OTA/main/MKPlayer_v2.64_mod.apk",
-  "sha256": "e3163c7e943524d71dbe8cad1b46942d82ac718d1951384db517ba9e93bd7d88",
+  "sha256": "89737d4517edd85af787d7cfbb715cc75c35eb7342a9698b14d258676dee7240",
   "isMandatory": false,
   "changelog": "- TEST OTA: ban 209 gia lap"
 }
