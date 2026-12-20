@@ -1,8 +1,8 @@
 {
-  "versionCode": 208,
-  "versionName": "2.6.4-selfota-1",
-  "apkUrl": "https://github.com/phuanvl123-KHOAPP/MKPlayer-OTA/raw/refs/heads/main/MKPlayer_v2.64_mod.apk",
-  "sha256": "d0281d8fcc8e390e3d75379d1f50233bd41a3c601993f5ba0ce86eefbe65734a",
+  "versionCode": 210,
+  "versionName": "2.6.4-testota",
+  "apkUrl": "https://github.com/phuanvl123-KHOAPP/MKPlayer-OTA/raw/refs/heads/main/MKPlayer_v2.64_license_210.apk",
+  "sha256": "1d958afb9f6107080153ca518f144b5441135c861fd3105c129a993d60374598",
   "isMandatory": false,
-  "changelog": "- Ban mod OTA dau tien\n- Chan cap nhat tu server hang\n- Tu cap nhat tu repo rieng cua ban"
+  "changelog": "Ban test OTA 210: license fail-open 6h (giu ma 6 ky tu), check tu repo MKPlayer-OTA."
 }
