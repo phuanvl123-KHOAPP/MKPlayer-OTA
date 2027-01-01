@@ -1,8 +1,8 @@
 {
-  "versionCode": 212,
+  "versionCode": 214,
   "versionName": "2.6.5",
-  "apkUrl": "https://github.com/phuanvl123-KHOAPP/MKPlayer-OTA/raw/refs/heads/main/MKPlayer_v2.65_test_212.apk",
-  "sha256": "065ef6ce8b99cec49d0fa9ceec472bb90be167a5c76aca4473df029a111f410a",
+  "apkUrl": "https://github.com/phuanvl123-KHOAPP/MKPlayer-OTA/raw/refs/heads/main/MKPlayer_v2.65_failopen_214.apk",
+  "sha256": "99039a81b6783e207f09d3b79488667bca35cf4e949caf05585ad635ddbb3cdb",
   "isMandatory": false,
-  "changelog": "Ban test OTA 212 (nen 2.6.5): cap nhat len core 2.6.5, giu kich hoat vinh vien + LicenseGuard fail-open 6h, hien thi phien ban 2.6.5."
+  "changelog": "Ban OTA 214 (nen 2.6.5): sua LicenseGuard sang that su fail-open nhu ban 210 (giu cache last_allowed khi mat mang / server loi, check 6h), chong khoa nhmam; giu kich hoat vinh vien + hien thi 2.6.5."
 }
